@@ -1,4 +1,3 @@
-openbao/openbao_2.7.2_linux_amd64.tar.gz:
-  size: 74907645
-  object_id: 7b4160c9-85f3-4b1c-4205-29e17593b07c
-  sha: sha256:582b1f3c2fdc5afd443b2d57a225ef654de75adea609fdb66731fd582a9cbc96
+openbao/openbao_2.7.4_linux_amd64.tar.gz:
+  size: 75120019
+  sha: sha256:07da74902ea02b35acf06dd5e446e02fd8dd982f82ca06a0ae6c4e27a38d0cd4
